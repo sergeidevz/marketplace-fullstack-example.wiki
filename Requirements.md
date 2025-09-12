@@ -1,5 +1,5 @@
 ### User Accounts & Profiles
-- User registration and login (email + social login if possible)  
+- User registration and login (email + social login if possible)  #1
 - User dashboard with profile management  
 - Ability for users to create/edit/delete their own listings (ads, profiles, or posts)  
 - Optional rating/review system for listings  
