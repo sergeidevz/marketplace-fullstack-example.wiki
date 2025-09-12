@@ -4,7 +4,7 @@
 - Ability for users to create/edit/delete their own listings (ads, profiles, or posts)  
 - Optional rating/review system for listings  
 
-see the discussion in #1
+see the discussion in [Issue #1](https://github.com/sergeidevz/marketplace-fullstack-example/issues/1)
 
 ### Listings & Categories
 - Users can post listings with title, description, photos, and videos  
